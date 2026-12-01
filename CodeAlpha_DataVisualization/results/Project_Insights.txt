@@ -1,0 +1,52 @@
+
+CODEALPHA DATA ANALYTICS INTERNSHIP
+PROJECT: E-COMMERCE BUSINESS PERFORMANCE & SALES ANALYTICS
+
+1. BUSINESS OVERVIEW
+- Total Revenue: R$13,591,643.70
+- Total Orders: 99,441
+- Products Sold: 112,650
+- Average Order Value: R$160.99
+- Average Product Price: R$120.65
+- Average Customer Review: 4.09/5
+- Unique Customers: 96,096
+
+2. SALES PERFORMANCE
+- Highest monthly revenue occurred in November 2017.
+- Revenue in November 2017 was R$1,010,271.37.
+- 2018 recorded the highest annual revenue.
+
+3. PRODUCT PERFORMANCE
+- Health & Beauty generated the highest category revenue.
+- Bed, Bath & Table recorded the highest number of units sold.
+
+4. REGIONAL PERFORMANCE
+- Sao Paulo generated the highest revenue.
+- Rio de Janeiro ranked second.
+- Minas Gerais ranked third.
+
+5. PAYMENT ANALYSIS
+- Credit cards were the dominant payment method.
+- Boleto ranked second.
+
+6. ORDER STATUS
+- 96,478 orders were delivered.
+- Delivered orders represented approximately 97.02% of all orders.
+
+7. DELIVERY PERFORMANCE
+- Average delivery time was 12.09 days.
+- Average delivery delay was -11.88 days.
+- Most delivered orders arrived early or on time.
+
+8. CUSTOMER SATISFACTION
+- Average review score was 4.09 out of 5.
+- Five-star reviews were the most common.
+
+9. CONCLUSION
+The analysis highlights strong sales performance,
+regional revenue concentration, popular product categories,
+credit card dominance, and generally positive customer
+satisfaction and delivery performance.
+
+TOOLS USED
+Python, Pandas, NumPy, Matplotlib, Seaborn, Plotly.
